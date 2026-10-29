@@ -30,6 +30,15 @@ struct FAQs: HTML {
                 VeinSCUI supports versions 0.8.0 or later with the 'VeinSCUI' trait enabled.
                 """)
             }
+            FAQItem(title: "Can it be used with SwiftData in the same app?") {
+                Text(markdown: """
+                Yes, SwiftData and Vein can co-exist. To support it for VeinSwiftUI, enable the `SwiftDataCompat` trait.
+                
+                Now Vein uses different KeyPaths for environment propagation: `veinContainer` instead of `modelContainer` and `veinContext` instead of `modelContext`.
+                
+                To use a Vein Query in the same file you use a SwiftData Query (or import SwiftData) either do `VeinSwiftUI.Query` or create a typealias.
+                """)
+            }
         }
     }
 }

@@ -15,7 +15,7 @@ struct RaptorWebsite {
 }
 
 struct ExampleSite: Site {    
-    var name = ""
+    var name = "Amethyst Vein "
     var titleSuffix = ""
     var url = URL(static: "https://vein.amethystsoft.de")
     
@@ -23,11 +23,16 @@ struct ExampleSite: Site {
         MainTheme()
     ]
     
-    var author = "Mia Koring"
+    nonisolated var author = "Mia Koring"
 
     var homePage = Home()
-    var layout = MainLayout()
-    var prettifyHTML: Bool = false
+    nonisolated var layout = MainLayout()
+    nonisolated var prettifyHTML: Bool = false
+    nonisolated var description: String? {
+        """
+        A SwiftData inspired framework, based on SQLite and SQLCipher. Compatible with Apple, Android, Linux and Windows. Works with frameworks like SwiftUI, SwiftCrossUI or Skip.
+        """
+    }
 }
 
 struct MainTheme: Theme {
