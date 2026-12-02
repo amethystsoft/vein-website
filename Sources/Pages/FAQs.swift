@@ -16,7 +16,7 @@ struct FAQs: HTML {
                 
                 On macOS and Linux the full test suite is ran with thread sanitizer enabled.
                 
-                Mid October 2026 there is a test to framework code ratio of about 1.3 to 1.
+                Mid October 2026 there is a test to framework code ratio of about 1.5 to 1.
                 """)
             }
             FAQItem(title: "What platforms and versions are supported?") {
@@ -27,7 +27,7 @@ struct FAQs: HTML {
                 
                 Android is supported with Swift 6.4 or later.
                 
-                VeinSCUI supports versions 0.8.0 or later with the 'VeinSCUI' trait enabled.
+                VeinSCUI supports versions 0.11.0 or later with the 'VeinSCUI' trait enabled.
                 """)
             }
             FAQItem(title: "Can it be used with SwiftData in the same app?") {
