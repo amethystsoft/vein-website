@@ -16,7 +16,7 @@ struct FAQs: HTML {
                 
                 On macOS and Linux the full test suite is ran with thread sanitizer enabled.
                 
-                Mid October 2026 there is a test to framework code ratio of about 1.5 to 1.
+                Early December 2026 there is a test to framework code ratio of about 1.5 to 1.
                 """)
             }
             FAQItem(title: "What platforms and versions are supported?") {
