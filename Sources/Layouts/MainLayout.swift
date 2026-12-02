@@ -17,7 +17,11 @@ struct MainLayout: Layout {
                 
                 HStack {
                     Text("© 2026 Mia Koring")
-                    Link("Imprint", destination: "https://www.miakoring.de/impressum")
+                    Link("imprint", destination: "https://www.miakoring.de/impressum")
+                    HStack(spacing: 8) {
+                        Link("privacy policy", destination: "https://miakoring.de/datenschutzerklaerung")
+                        Link("[en]", destination: "https://miakoring.de/privacy-policy-en")
+                    }
                 }
                 Text {
                     "Created in Swift with "
