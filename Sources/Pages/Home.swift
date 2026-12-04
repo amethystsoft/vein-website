@@ -47,7 +47,7 @@ struct HeroSection: HTML {
                     Image("/images/vein-logo.svg", description: "Amethyst Vein Logo")
                         .resizable()
                         .logoWidth()
-                    
+
                     Text("Vein")
                         .font(.xxLarge)
                         .fontWeight(.medium)
@@ -58,33 +58,34 @@ struct HeroSection: HTML {
                     .fontWeight(.medium)
                     .style(.width(.dvw(100)))
                     .style(.backgroundImage("linear-gradient(0deg, var(--bg-page) 0%, color-mix(in srgb, #DE69FF 50%, transparent) 50%, var(--bg-page) 100%)"))
-                
+
                 Text("Vein provides a safe, declarative and elegant foundation to handle data persistence for your Swift apps on any major platform.")
                     .font(.title3)
                     .foregroundStyle(.secondary)
                     .fontWeight(.regular)
                     .frame(maxWidth: 700)
-                
+
                 Spacer(size: .medium)
-                
+
                 HStack {
                     Link("Get Started", destination: .tutorial())
                         .linkOpenBehavior(.frame("_blank"))
                         .primaryButton()
+                    CodebergStarButton(owner: "amethystsoft", repo: "vein")
                     StarButton(owner: "amethystsoft", repo: "vein")
                 }
                 Include("mentions.html")
             }
-            .padding(.vertical, .xLarge)
-            
+                .padding(.vertical, .xLarge)
+
             CodeBlock(.swift) { Resources.firstExampleCode }
                 .lineNumberVisibility(.hidden)
                 .multilineTextAlignment(.leading)
                 .style(.custom("mask-image", value: "linear-gradient(to bottom, black 80%, transparent 100%)"))
                 .style(.custom("-webkit-mask-image", value: "linear-gradient(to bottom, black 80%, transparent 100%)"))
                 .cornerRadius(15)
-            .frame(maxWidth: 780)
+                .frame(maxWidth: 780)
         }
-        .multilineTextAlignment(.center)
+            .multilineTextAlignment(.center)
     }
 }
