@@ -27,7 +27,7 @@ struct FAQs: HTML {
                 
                 Android is supported with Swift 6.4 or later.
                 
-                VeinSCUI supports versions 0.11.0 or later with the 'VeinSCUI' trait enabled.
+                VeinSCUI supports versions 0.8.0 or later with the 'VeinSCUI' trait enabled.
                 """)
             }
             FAQItem(title: "Can it be used with SwiftData in the same app?") {
