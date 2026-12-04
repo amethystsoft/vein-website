@@ -74,6 +74,8 @@ struct HeroSection: HTML {
                     CodebergStarButton(owner: "amethystsoft", repo: "vein")
                     StarButton(owner: "amethystsoft", repo: "vein")
                 }
+                    .style(.flexWrap(.wrap))
+                    .style(.justifyContent(.center))
                 Include("mentions.html")
             }
                 .padding(.vertical, .xLarge)
